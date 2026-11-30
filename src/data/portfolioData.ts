@@ -132,6 +132,44 @@ export const portfolioData: PortfolioData = {
   projects: [
     // Repo privado: sin repoUrl.
     {
+      id: 'yomigurumis',
+      title: 'Yomigurumis',
+      tagline:
+        'Tienda de amigurumis tejidos a mano en Colombia con cotizador en vivo: el cliente elige tamaño y detalles, el precio se actualiza al instante y el pedido sale por WhatsApp. Detrás, un panel para gestionar catálogo, pedidos, pagos y entregas.',
+      description:
+        'Tienda web de amigurumis tejidos a mano en crochet ("Crochet con amor"). El cliente elige el tamaño y los detalles de cada pieza y el precio se actualiza al instante; junta varios productos en un carrito y el pedido se envía por WhatsApp con un mensaje listo y un enlace de seguimiento. La dueña administra productos, fotos, tamaños, detalles y precios desde el admin de Django, y lleva pedidos, pagos y fechas de entrega desde un panel propio pensado para el celular.',
+      problem:
+        'Vender piezas hechas a mano por chat obliga a cotizar cada combinación de tamaño y detalles a mano, y a llevar pedidos, pagos y entregas sin un sistema.',
+      solution:
+        'Un catálogo con cotizador en vivo que usa las mismas reglas de precio que el servidor (lo que muestra la página es lo que se paga), pedido por WhatsApp y un backend en Django que guarda cada pedido y lo convierte en una cola de trabajo con estados, pagos y fechas.',
+      highlights: [
+        'Cotizador en vivo: total = base + tamaño + detalles, en pesos enteros. El frontend calcula con las reglas del catálogo y el backend recalcula al registrar el pedido; los dos pasan por los mismos casos de prueba.',
+        'Admin de Django en español: productos, categorías, fotos en Cloudinary, tamaños con su medida, detalles con precio o que piden un texto (como un nombre bordado), testimonios y configuración de la tienda. Al guardar, el sitio se reconstruye solo con un deploy hook, con antirrebote y reintentos.',
+        'Panel de pedidos instalable en el celular: estados de nuevo a entregado, pagos y anticipo, cola de tejido con fechas y alertas de atraso, pedidos manuales, ajuste de precio con motivo, edición por renglón, aviso al cliente por WhatsApp, pausa de pedidos y respaldo.',
+        'Seguridad: API del panel con tokens knox (guardados con hash y con vencimiento), bloqueo por intentos fallidos con django-axes, límites por IP y CSP estricta sin unsafe-inline.',
+        'Carrito con varios productos en un solo pedido y seguimiento para el cliente con un enlace secreto y la página "Mis pedidos".',
+        'Sitio estático con prerender del head para SEO y vistas previas en WhatsApp, ovillo 3D con Three.js y Lighthouse móvil entre 95 y 100. Pruebas con Vitest, Playwright y axe, y tests del backend en Django.',
+        'Desplegado en Cloudflare Pages (tienda), Render (API), Neon (PostgreSQL) y Cloudinary (imágenes).',
+      ],
+      role: 'Diseñé la arquitectura y lo construí por fases, del backend al despliegue, con Claude Code como asistente de desarrollo: dirigí, revisé y aprobé cada fase.',
+      tech: [
+        'React',
+        'TypeScript',
+        'Tailwind CSS',
+        'Three.js',
+        'Django',
+        'Django REST Framework',
+        'PostgreSQL',
+        'Cloudflare Pages',
+      ],
+      liveUrl: 'https://yomigurumis.kodce.com',
+      image: '/images/projects/yomigurumis.webp',
+      featured: true,
+      isPrivate: true,
+      year: 2026,
+    },
+    // Repo privado: sin repoUrl.
+    {
       id: 'promptazo',
       title: 'Promptazo',
       tagline:

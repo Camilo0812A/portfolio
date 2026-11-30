@@ -51,7 +51,7 @@ El sitio muestra quién soy, mi stack con niveles reales, mis habilidades blanda
       <sub><b>Sobre mí</b> · retrato de partículas</sub>
     </td>
     <td align="center" valign="top" width="50%">
-      <img src="docs/screenshots/projects-desktop.webp" alt="Primera card de Proyectos con la captura de Promptazo"><br>
+      <img src="docs/screenshots/projects-desktop.webp" alt="Primera card de Proyectos con la captura de Yomigurumis"><br>
       <sub><b>Proyectos</b> · cards apiladas</sub>
     </td>
   </tr>
